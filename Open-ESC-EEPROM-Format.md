@@ -1,4 +1,4 @@
-## Open Esc Eeprom Format. 48 Bytes.
+## Total 48 Bytes.
 ### Common Section First 18 Bytes
 
         0x01,              // esc boot byte, must be 1 in order to load main app byte 0
