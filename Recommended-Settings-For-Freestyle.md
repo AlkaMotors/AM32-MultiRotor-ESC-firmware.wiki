@@ -28,7 +28,9 @@ Although it is difficult for you to obtain an accurate KV number, in most cases,
 
 ## Motor/ESC Protocol
 
-We always recommend you to use Dshot300, as the bi-directional Dshot has inevitable errors, and we only support Dshot300.
+When you wanna use bi-directional Dshot to get RPM feedback from ESCs, you should use Dshot300, as the bi-directional Dshot has inevitable errors, and we only support Dshot300 when Dshot is in bi-direction.
+
+For regular Dshot, Dshot300/600 works fine.
 
 ## What about the rest settings?
 
