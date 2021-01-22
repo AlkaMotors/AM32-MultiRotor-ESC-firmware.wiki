@@ -28,11 +28,7 @@ Although it is difficult for you to obtain an accurate KV number, in most cases,
 
 ## Motor/ESC Protocol
 
-We always recommend you to use Dshot300, as the bi-directional Dshot has inevitable errors.
-
-Although dshot300 is slightly slower than dshot600, its Dshot telemetry error is smaller than dshot600, and it can exceed 1% rarely. This is quite important for a safe flight.
-
-Once the Dshot telemetry error is too high, the RPM filters of the FC will make noise leak from the notch, which will seriously lower the flight performance and even might cause convulsions or out of control
+We always recommend you to use Dshot300, as the bi-directional Dshot has inevitable errors, and we only support Dshot300.
 
 ## What about the rest settings?
 
