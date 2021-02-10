@@ -1,6 +1,6 @@
 This is to give a quick overview of flash memory structure for uploading AM32 with a ST-LINK, no flight controller is needed.
 
-You will need to have a working ST-LINK and a writeable ESC. If your speed controller has been write locked or read out protected you will need to use the ST-LINK to change option bytes of the MCU to allow erasing to start with a blank MCU.
+You will need to have a working ST-LINK and a writeable ESC. If your speed controller has been write locked or read out protected you will need to use the ST-LINK to change option bytes of the MCU and erase the memory.
 
 If the file ends with _FULL ( i.e. WRAITH32_CRAWLER_FULL.bin ) this is to be flashed to the base address of the MCU (0x0800000). This file will contain all the parts needed to fill the  memory. Only flash this single file.  
 
