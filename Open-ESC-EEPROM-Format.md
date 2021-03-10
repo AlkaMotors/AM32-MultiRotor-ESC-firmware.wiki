@@ -23,9 +23,15 @@
         0x0e,      // motor poles default 14 byte 27
         0x01,      // brake on stop, default 1 byte 28
         0x00,      // stall protection, default 0, byte 29
-        0x00,      // low voltage cutoff active default 0
-        0x30,      // cell cuttoff voltage in volts * 10.. default 30 = 3.0v byte 31
-	
-        0x23, 0x20, 0x20, 0x20, 0x23,  // unused for now
-        0x4e, 0x45, 0x4f, 0x45, 0x53, 0x43,  // unused
-        0x23, 0x66, 0x30, 0x35, 0x31  // up to byte 48 for future use
+
+## Version 1,      // Items after this point were not available until eeprom version 1, Firmware version 1.65 or later
+  
+        0x05,      // beep volume     byte 30            range 0 to 11
+        0x00,      // 30 Millisecond telemetry output byte 31      0 or 1
+        0x80,      //servo low value =  (value*2) + 750us byte 32
+        0x80,      //servo high value = (value *2) + 1750us    byte 33
+        0x80,      //servo neutral base 1374 + value microseconds. IE 128 = 1500 us. deafault 128 (0x80)
+        0x32,      //servo dead band 0-100, applied to either side of neutral default 50.      byte 35
+        0x00,      //low voltage cut-off, default 0                                         byte 36
+        0x32,      //low voltage cut-off threshold, base 2.5 volts plus value,  default (50) = 3.0v cutoff value   byte 37
+        0x00,      // rc car type reversing, brake on first application return to center to reverse default 0  byte 38
