@@ -24,7 +24,7 @@
         0x01,      // brake on stop, default 1 byte 28
         0x00,      // stall protection, default 0, byte 29
 
-#### Version 1,      // Items after this point were not available until eeprom version 1, Firmware version 1.65 or later
+#### Version 1 - Items after this point were not available until eeprom version 1, Firmware version 1.65 or later
   
         0x05,      // beep volume     byte 30            range 0 to 11
         0x00,      // 30 Millisecond telemetry output byte 31      0 or 1
