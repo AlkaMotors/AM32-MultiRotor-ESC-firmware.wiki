@@ -1,6 +1,6 @@
 ## TL;DR
 
-- Turn on Viaiable PWM frequency
+- Turn on Viarable PWM frequency
 - Set Motor KV and Motor poles to match the motor
 - Always use Dshot300 as Motor/ESC protocol
 
@@ -34,4 +34,4 @@ For regular Dshot, Dshot300/600 works fine.
 
 ## What about the rest settings?
 
-If you have no other special requirement and just wanna fly a typical freestyle drone, then you should keep the rest of the parameters as default
+If you have no other special requirement and just wanna fly a typical freestyle drone, then you should keep the rest of the parameters as default.
