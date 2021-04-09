@@ -12,6 +12,7 @@ Those are known ESCs that can work with existing targets
 |           |Aikon AK32Pin 35A mini V1|    |
 |           |DarwinFpv 50A      |          |
 |           |Flywoo Goku GN745  |          |
+|           |Hifion 60a         |
 |TMOTOR55   |T-Motor 55A 4-in-1 |PB4       |
 |TMOTOR45   |T-Motor 45A 4-in-1 |PA2       |
 |           |Airbot Ori32 4-in-1|          |
