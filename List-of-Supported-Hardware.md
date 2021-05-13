@@ -24,7 +24,7 @@ Those are known ESCs that can work with existing targets
 |FD6288     |AM FD6288 open esc variants|PA2|
 |SISKIN     |Siskin 50A         |PA2       |
 |           |RacerStar Tatoo 8A |          |
-|HGLRC      |HGLRC 60A         |PA2       |
+|HGLRC      |HGLRC 60A (T-Rex)         |PA2       |
 |MAMBA F40  |DIATONE MAMBA F40PRO|PB4      |
 |MAMBA F50  |DIATONE MAMBA F50PRO|PB4      |
 |MAMBA F60  |DIATONE MAMBA F60PRO|PB4      |
