@@ -13,3 +13,8 @@ The BOOTLOADER area-- This occupies the first 4kb of memory, this communicates w
 The AM32_TARGET_FIRMWARE -- There are 27 kb set aside for the main app in the case of a 32kb mcu. This is the file that was downloaded from Github Releases for your specific speed controller. With the ST-LINK, this file is to be uploaded to memory address 0x08001000 ( 4 KB higher than base address). This is the only part of memory that gets updated when a new firmware version is released.
 
 The EEPROM ( emulated in flash memory ) -- last 1kb,  A section of flash memory separate from the main app that contains the users settings. For a 32 Kb memory mcu like the f051 or f031 the default settings need to be uploaded to memory address 0x08007C00 ( 1kb from the end of flash ). For a 128 kb mcu like the G071 the default settings would be uploaded to 0x0801F800 and the eeprom is 2kb. Note, the main firmware will not start running without an eeprom.[The eeprom binary is located here](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/blob/master/eeprom_version_1_7c00.bin)
+
+Example command lines for the three-step flashing process (F051, PB4 bootloader):  
+`st-flash --format='binary' write PB4_BOOTLOADER_V6.bin 0x08000000`  
+`st-flash --format='ihex' write FD6288_1.69.hex`  
+`st-flash --format='binary' write eeprom_version_1_7c00.bin 0x08007c00`  
