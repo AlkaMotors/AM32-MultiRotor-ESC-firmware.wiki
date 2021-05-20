@@ -19,7 +19,7 @@ Example command lines for the three-step flashing process (F051, PB4 bootloader)
 `st-flash --format='ihex' write FD6288_1.69.hex`  
 `st-flash --format='binary' write eeprom_version_1_7c00.bin 0x08007c00`  
 
-If you want to create a firmware dump of your current ESC - including bootloader and eeprom (with your settings) on top of the actual application, you can do that, too. Here's an example for a device with 32 KB Flash:  
+If you want to create a firmware dump of your current ESC - including bootloader and eeprom (with your settings) on top of the actual application - you can do that, too. Here's an example for a device with 32 KB Flash:  
 `st-flash --format='ihex' read dump.hex 0x08000000 0x8000`  
 
 you can then flash that to a new ESC with  
