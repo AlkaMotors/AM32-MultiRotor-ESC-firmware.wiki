@@ -3,6 +3,7 @@
 I use the cheapest Arduino Nano's that I can find. They use the a ATmega328P chip but other chips also may work with Method 1. For example [these amazon recommended ones will work fine.](https://www.amazon.com/REXQualis-Board-ATmega328P-Compatible-Arduino/dp/B07WK4VG58/ref=sr_1_3?dchild=1&keywords=arduino+nano&qid=1622050608&s=electronics&sr=1-3). You can also find Nano's with different USB plug types that suit your preference, they all work the same. 
 
 You want to connect the Signal/PWM from the ESC the pin D3 on the Arduino Nano and Ground to Ground (I know they call it one wire but there are 2 😄 
+
 ![](https://i.ibb.co/7NFNgqv/20210526-111526.jpg)
 
 **Note:** Some of these cheap Arduino Nano's come with a different (Older) bootloader, but its no big deal, both of these methods will work with either bootloader. 
