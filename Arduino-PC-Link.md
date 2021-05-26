@@ -32,7 +32,7 @@ First go to https://www.mediafire.com/folder/dx6kfaasyo24l/BLHeliSuite to downlo
 Learning to use an Arduino is fun and challenging. I highly recommend using Arduino IDE to get your feet wet in the programming world.
 Here is a link to the BLHheli 1wire code that you can upload to your Arduino [AM32pin3Link.ino](https://drive.google.com/file/d/1mNtyFT8vCCuluOSboFM-9JDNLDlwlLS8/view?usp=sharing).
 
-This is slightly more Involved then I can thoroughly explain right now but after installing the Arduino IDE you will probably need to go into tools>Boards manager and install the drivers for your board, then again in the tools menu select your board, bootloader and port. Double clicking on the ino file should import it directly then you verify and upload it.
+This is slightly more involved then I can thoroughly explain right now. Basically after installing the Arduino IDE you will probably need to go into tools>Boards manager and install the drivers for your Arduino board, then again in the tools menu select your board, bootloader and port. Double clicking on the .ino file should import it directly then you verify and upload it.
 
 ## Using the Arduino PC Link with AM32 config Tool
 
