@@ -37,7 +37,7 @@ This is slightly more involved then I can thoroughly explain right now. Basicall
 
 ## Using the Arduino PC Link with AM32 config Tool
 
-You must use version 1.67 of The [Multi ESC Config tool ](https://drive.google.com/file/d/1o5XP8kSecdH3bPRClUwI7150Od7UdhkG/view)
+You must use version 1.67 of The [Multi ESC Config tool ](https://drive.google.com/file/d/1o5XP8kSecdH3bPRClUwI7150Od7UdhkG/view) or higher. 
 
 Connect your programed Arduino PC Link to your PC's USB port. 
 
