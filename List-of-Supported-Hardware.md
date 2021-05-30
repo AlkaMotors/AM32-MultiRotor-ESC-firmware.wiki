@@ -6,10 +6,8 @@ Those are known ESCs that can work with existing targets
 |Target Name| Compatible ESCs   |Bootloader|
 | :-----    | ----              | ----     |
 |IFLIGHT    |iFlight 20x20 35A  |PB4       |
-|           |iFlight Succexx 55A|
-|
-|           |iFlight Succexx 80A|
-|
+|           |iFlight Succexx 55A|          |
+|           |iFlight Succexx 80A|          |
 |           |iFlight Succexx 55A Slim|     |
 |           |JHEMCU 55A         |          |
 |           |Aikon AK32Pin 35A mini V1|    |
