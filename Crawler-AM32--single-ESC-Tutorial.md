@@ -129,7 +129,10 @@ With your ESC and ST-Link connected, open STM32CubeProgrammer and click the gree
 10. Click Start Programming to upload the file.
 
 
+[
 ![](https://i.ibb.co/Tk3yTqW/cube2a.jpg)
+](https://i.ibb.co/Tk3yTqW/cube2a.jpg)
+
 
 
 Repeat the above steps for each file, uploading it the the appropriate destination address in part 7.
