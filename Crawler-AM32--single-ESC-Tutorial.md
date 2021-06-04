@@ -7,6 +7,7 @@ These instruction are designed with a single esc for RC crawlers in mind, but th
 * ST-link v2 programmer with jumper wires
 * soldering Iron with a small tip 
 * wires
+* Battery plug
 * non acid flux
 * computer (I use Windows 10, but it can be done on Linux as well, possibly on a Mac to but I am not sure)
 
