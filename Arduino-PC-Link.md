@@ -62,3 +62,13 @@ Now you can adjust your settings, change tabs and upload new firmware, or load d
 To double check that your settings were applied, close the connection then re-connect and hit M1 again.
 
 ![](https://i.ibb.co/52Z3gqT/ESC-Config-Tool.jpg)
+
+For a Crawler you want to:
+* Reverse rotation is optional
+* Have Complementary PWM on
+* Variable PWM is optional
+* Bi-direction should be selected to have forward and reverse
+* Stuck Rotor Protection should be off
+* Brake on stop is optional
+* Stall protection is optional, recommended is on
+* Sinusoidal Startup is optional, recommended is on for slower startup
