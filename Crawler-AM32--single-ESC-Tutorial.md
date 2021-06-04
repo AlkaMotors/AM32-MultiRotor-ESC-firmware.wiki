@@ -14,7 +14,7 @@ Optional supplies
 * a magnifying glass, or a good zoom app for your phone camera, I use open camera (for android) because it doesn’t fall asleep.
 * [Dupont Crimpers and Plugs](https://smile.amazon.com/QLOUNI-Crimping-Housing-Connector-Assortment/dp/B07DZB8NDW/ref=sr_1_12?dchild=1&keywords=dupont+crimper+plug&qid=1622790435&sr=8-12)
 
-[[https://github.com/Voodoobrew101/Media/blob/main/st%20link.png|alt=stlink]]
+[[https://github.com/Voodoobrew101/Media/blob/main/stlink.png|alt=stlink]]
 
 # Step 2: Soldering
 
