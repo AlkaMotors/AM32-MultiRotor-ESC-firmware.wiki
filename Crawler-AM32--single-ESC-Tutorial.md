@@ -104,7 +104,7 @@ With your ESC and ST-Link connected, open STM32CubeProgrammer and click the gree
 
 2. Select “Read Out Protection” and Set to AA ( AKA level 0 )
 
-3. Select “Write Protection” and check all the empty boxes, scroll through, get them all and clickapply.
+3. Select “Write Protection” and check all the empty boxes, scroll through, get them all and click apply.
 
 4. Now do a full chip memory erase
 
