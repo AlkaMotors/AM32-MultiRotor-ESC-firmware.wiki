@@ -58,7 +58,7 @@ Note how the ST-link in this picture has the terminals in a different order, Mak
 [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html#get-software)
 We need this to disable write protection on the Option bytes, and to load the firmware. 
 
-You may see images of the older version of this software [STM32 ST-LINK utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) Either software will work about the same, mustly the difference is the user interface.
+You may see images of the older version of this software [STM32 ST-LINK utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) Either software will work about the same, mostly the difference is the user interface.
 
 I think you need to register or something to download the software, but it's free, no credit card, just an annoyance.
 
