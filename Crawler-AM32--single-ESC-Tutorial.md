@@ -97,8 +97,11 @@ Plug the USB on the ST-Link into the Computer
 With your ESC and ST-Link connected, open STM32CubeProgrammer and click the green connect button in the upper right corner.
 
 ## Erasing the BLHeli32 firmware from the ESC 
+
+<img src="https://github.com/Voodoobrew101/Media/blob/main/Stop_sign.png" data-canonical-src="https://github.com/Voodoobrew101/Media/blob/main/Stop_sign.png" width="200" height="200" />
+
 ```diff
-- (this is a point of no return, there will be no way to upload BLHeli32 firmware to the esc)
+- (This is a point of no return! There will be no way to re-upload BLHeli32 back to the esc once erased)
 ```
 1. Click on OB (Option bytes)
 
