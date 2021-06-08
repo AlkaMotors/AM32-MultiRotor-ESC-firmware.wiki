@@ -66,7 +66,7 @@ I think you need to register or something to download the software, but it's fre
 
 There are 3 pieces of firmware to upload to the ESC
 
-* **The bootloader:** Use the [List of Supported Hardware](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) To determine Which bootloader is right for your esc. Download the appropriate bootloader for your esc. [Bootloader Downloads](https://github.com/AlkaMotors/AM32_Bootloader_F051/releases)
+* **The bootloader:** Use the [List of Supported Hardware](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) To determine Which bootloader is right for your esc. Download the appropriate bootloader for your esc. [Bootloader Downloads](https://github.com/AlkaMotors/AM32_Bootloader_F051/releases) and [Newer Experimental Bootloader Downloads](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/tree/experimental/Release)
 * **The Firmware:** Download the appropriate firmware for your ESC [Firmware Downloads](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/releases/)
 * **The eeprom:** which stores your settings [The eeprom binary is located here](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/blob/master/eeprom_version_1_7c00.bin)
 
