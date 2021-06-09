@@ -30,7 +30,7 @@
         0x00,      // 30 Millisecond telemetry output byte 31      0 or 1
         0x80,      //servo low value =  (value*2) + 750us byte 32
         0x80,      //servo high value = (value *2) + 1750us    byte 33
-        0x80,      //servo neutral base 1374 + value microseconds. IE 128 = 1502 us. default 128 (0x80)
+        0x80,      //servo neutral base 1374 + value microseconds. i.e. 128 = 1502 us. default 128 (0x80)
         0x32,      //servo dead band 0-100, applied to either side of neutral default 50.      byte 35
         0x00,      //low voltage cut-off, default 0                                         byte 36
         0x32,      //low voltage cut-off threshold, base 2.5 volts plus value,  default (50) = 3.0v cutoff value   byte 37
