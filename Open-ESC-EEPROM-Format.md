@@ -16,8 +16,8 @@
         0x01,      //complementary pwm byte 20 default 1
         0x01,      //variable pwm frequency 21 default 1
         0x01,      //stuck rotor protection 22 default 1
-        0x02,      // timing advance x7.5, ei 2 = 15 degrees byte 23 default (0x02)
-        0x18,      // pwm frequency mutiples of 1k..  byte 24 default 24khz (0x18)
+        0x02,      // timing advance x7.5, i.e. 2 = 15 degrees byte 23 default (0x02)
+        0x18,      // pwm frequency multiples of 1k..  byte 24 default 24khz (0x18)
         0x64,      // startup power 50-150 percent default 100 percent byte 25 ( 0x64)
         0x37,      // motor KV in increments of 40 default 55 = 2200kv
         0x0e,      // motor poles default 14 byte 27
@@ -30,7 +30,7 @@
         0x00,      // 30 Millisecond telemetry output byte 31      0 or 1
         0x80,      //servo low value =  (value*2) + 750us byte 32
         0x80,      //servo high value = (value *2) + 1750us    byte 33
-        0x80,      //servo neutral base 1374 + value microseconds. IE 128 = 1500 us. deafault 128 (0x80)
+        0x80,      //servo neutral base 1374 + value microseconds. IE 128 = 1502 us. default 128 (0x80)
         0x32,      //servo dead band 0-100, applied to either side of neutral default 50.      byte 35
         0x00,      //low voltage cut-off, default 0                                         byte 36
         0x32,      //low voltage cut-off threshold, base 2.5 volts plus value,  default (50) = 3.0v cutoff value   byte 37
