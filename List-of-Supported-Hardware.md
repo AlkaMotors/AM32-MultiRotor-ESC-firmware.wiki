@@ -29,7 +29,7 @@ Those are known ESCs that can work with existing targets
 |MAMBA F40  |DIATONE MAMBA F40PRO|PB4      |
 |MAMBA F50  |DIATONE MAMBA F50PRO|PB4      |
 |MAMBA F60  |DIATONE MAMBA F60PRO|PB4      |
-|HAKRC 35A 2-5S |DIATONE|PB4      |
+|DIATONE |HAKRC 35A 2-5S|PB4      |
 
 # Hardware Groups
 The experimental branch puts all ESCs into a number of "hardware groups" with functionally equivalent pinouts. These are defined for each MCU.
