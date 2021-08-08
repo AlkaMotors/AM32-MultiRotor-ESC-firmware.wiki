@@ -16,6 +16,7 @@ Those are known ESCs that can work with existing targets
 |           |Flywoo Goku GN745  |          |
 |           |HifionRC H60a Pro 4-in-1|     |
 |           |Aikon AK32 35ASingle|         | 
+|           |Skystars BL32 4-in-1|         |
 |TMOTOR55   |T-Motor 55A 4-in-1 |PB4       |
 |TMOTOR45   |T-Motor 45A 4-in-1 |PA2       |
 |           |Airbot Ori32 4-in-1|          |
@@ -27,6 +28,7 @@ Those are known ESCs that can work with existing targets
 |SISKIN     |Siskin 50A         |PA2       |
 |           |RacerStar Tatoo 8A |          |
 |HGLRC      |HGLRC 60A (T-Rex)         |PA2       |
+|           |Foxeer Reaper 45A|            |
 |MAMBA F40  |DIATONE MAMBA F40PRO|PB4      |
 |MAMBA F50  |DIATONE MAMBA F50PRO|PB4      |
 |MAMBA F60  |DIATONE MAMBA F60PRO|PB4      |
