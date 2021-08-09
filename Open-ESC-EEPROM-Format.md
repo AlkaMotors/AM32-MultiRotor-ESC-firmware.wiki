@@ -35,3 +35,6 @@
         0x00,      //low voltage cut-off, default 0                                         byte 36
         0x32,      //low voltage cut-off threshold, base 2.5 volts plus value,  default (50) = 3.0v cutoff value   byte 37
         0x00,      // rc car type reversing, brake on first application return to center to reverse default 0  byte 38
+        0x00,      // Use Hall sensors if equipped  byte 39
+        0x08,      // Sine Mode Range 5-25 percent throttle default 8   byte 40
+        0x0a,      // Drag Brake Strength 1-10 , 10 being full strength, default 10   byte 41
