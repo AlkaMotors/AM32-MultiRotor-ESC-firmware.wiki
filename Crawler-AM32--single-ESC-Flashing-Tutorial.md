@@ -47,9 +47,8 @@ Attach a motor wire to each of the 3 motor terminals on the opposite side and ad
 
 Your esc should look something like this (I have also installed an optional 2 pin JST RCY plug for a direct power servo)
 
-[
-![](https://i.ibb.co/513HT9F/20210604-001741a.jpg)
-](https://i.ibb.co/513HT9F/20210604-001741a.jpg)
+[[https://github.com/Voodoobrew101/Media/blob/main/20210604_001741b.jpg|alt=ST-Link connected]]
+
 
 Note how the ST-link in this picture has the terminals in a different order, Make sure you use the proper order for your device. 
 
