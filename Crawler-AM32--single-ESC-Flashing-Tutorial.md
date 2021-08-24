@@ -150,7 +150,7 @@ Alternatively you can continue on to the Configuration tool and upload the lates
 Directions for Connecting to the configuration tool can be found [Here.](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/Arduino-PC-Link)
 
 [
-![Arduino Connections and Changing Settings](https://github.com/Voodoobrew101/Media/blob/main/Flash%20Firmware800.png?raw=true)
+![Arduino Connections and Changing Settings](https://github.com/Voodoobrew101/Media/blob/main/Flash%20Firmware-2.png?raw=true)
 ](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/Arduino-PC-Link)
 
 # Step x: Testing
