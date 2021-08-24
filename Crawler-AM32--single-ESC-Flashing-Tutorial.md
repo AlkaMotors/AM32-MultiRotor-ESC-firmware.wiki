@@ -1,15 +1,15 @@
-Updated: June/04/2021
+Updated: August/24/2021
 
 These instruction are designed with a single esc for RC crawlers in mind, but the steps are basically the same for quadcopter use. For a 4in1 ESC you will need to connect and program each of the 4 ESC's individually.
 
 # Step 1: Gather your supplies
-* You’re going to need a [compatible ESC](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) (I am using am Airbot Wraith32)
+* You’re going to need a [compatible ESC](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/List-of-Supported-Hardware) ( I am using am Airbot Wraith32 )
 * ST-link v2 programmer with jumper wires
 * soldering Iron with a small tip 
 * wires
 * Battery plug
 * non acid flux
-* computer (I use Windows 10, but it can be done on Linux as well, possibly on a Mac to but I am not sure)
+* computer ( I use Windows 10, but it can be done on Linux as well, possibly on a Mac to but I am not sure )
 
 Optional supplies 
 * a magnifying glass, or a good zoom app for your phone camera, I use open camera (for android) because it doesn’t fall asleep.
@@ -25,27 +25,29 @@ We need some tiny wire, I use stranded silicone 26awg wire.
 
 Solder wires 26g to: 
 
-![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+)SWD (SWDIO), 
+![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+)SWD ( SWDIO ), 
 
-![#66cc66](https://via.placeholder.com/15/66cc66/000000?text=+)SWC (SWCLK), 
+![#66cc66](https://via.placeholder.com/15/66cc66/000000?text=+)SWC ( SWCLK )
+
+An alternative to soldering to the tiny SWD and SWC pads is to make a harness and use pogo pins like this [POGO Pin demo](https://youtu.be/yZ-45muuTCs) 
 
 ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+)PWM, 
 
-![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+)+ (POS, main positive power in for ESC) and
+![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+)+ ( POS, main positive power in for ESC ) and
 
-![#000000](https://via.placeholder.com/15/000000/000000?text=+)- (GND, main negative power in for ESC).
+![#000000](https://via.placeholder.com/15/000000/000000?text=+)- ( GND, main negative power in for ESC ).
 
 Also Solder larger Battery wires (14g to 18g) to:
 
-![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+)+ (POS, main positive power in for ESC) and
+![#ff0000](https://via.placeholder.com/15/ff0000/000000?text=+)+ ( POS, main positive power in for ESC ) and
 
-![#000000](https://via.placeholder.com/15/000000/000000?text=+)- (GND, main negative power in for ESC).
+![#000000](https://via.placeholder.com/15/000000/000000?text=+)- ( GND, main negative power in for ESC ).
 
 and attach a battery plug.
 
 Attach a motor wire to each of the 3 motor terminals on the opposite side and add plugs as well.
 
-Your esc should look something like this (I have also installed an optional 2 pin JST RCY plug for a direct power servo)
+Your esc should look something like this ( I have also installed an optional 2 pin JST RCY plug for a direct power servo )
 
 [[https://github.com/Voodoobrew101/Media/blob/main/20210604_001741b.jpg|alt=ST-Link connected]]
 
@@ -76,6 +78,8 @@ Alternatively if you are using a wraith32 esc for a RC crawler you can download 
 Relatively straight forward, make sure you have your wires in the right locations.
 
 3 wires connect the ESC to the ST-Link
+
+![ST-Link Connections](https://github.com/Voodoobrew101/Media/blob/main/Flash%20Bootloader800.png?raw=true)
 
 ![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+)SWD (SWDIO), 
 
@@ -123,10 +127,13 @@ With your ESC and ST-Link connected, open STM32CubeProgrammer and click the gree
 * Bootloaders and _FULL.bins are uploaded to 0x08000000
 * Target firmware and _PART.bins are uploaded to 0x08001000 
 * EEPROM binary for f051 or f031 chips are uploaded to 0x08007C00
+* Tip: It is safer and easier to upload the Firmware Target with the configuration tool with an Arduino or Flight controller, then upload default EEPROM settings by clicking "Send Default Settings" 
+* Note: the esc will not work without uploading EEPROM settings
+* Note: The _FULL.bin files contain the Bootloader, EEPROM and Target files.
 
-8. Check the Skip flash erase before programming box if it isn’t already
+8. Check the Skip flash erase before programming box if it isn’t already ( You dont want to erase your previous uploads if you are loading the files Individually )
 
-9. Check the verify programming box if it isn’t already
+9. Check the verify programming box if it isn’t already ( optional )
 
 10. Click Start Programming to upload the file.
 
@@ -136,17 +143,22 @@ With your ESC and ST-Link connected, open STM32CubeProgrammer and click the gree
 ](https://i.ibb.co/Tk3yTqW/cube2a.jpg)
 
 
-
 Repeat the above steps for each file, uploading it the the appropriate destination address in part 7.
 
+Alternatively you can continue on to the Configuration tool and upload the latest Firmware and Change settings.
 
-# Step 7: Testing
+Directions for Connecting to the configuration tool can be found [Here.](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/Arduino-PC-Link)
+
+
+
+# Step x: Testing
 
 At this point you should have a functional ESC. [The settings can be adjusted later using this Tutorial for an Arduino PC Link.](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/Arduino-PC-Link) You should be able to connect a motor and power it on to hear startup beeps and arming tones if you also connected a receiver. 
 
-# Step 8: Unsoldering
+# Step xx: Unsoldering
 
 We will no longer need the 
+
 ![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+)SWD (SWDIO) and  
 
 ![#66cc66](https://via.placeholder.com/15/66cc66/000000?text=+)SWC (SWCLK) Wires
