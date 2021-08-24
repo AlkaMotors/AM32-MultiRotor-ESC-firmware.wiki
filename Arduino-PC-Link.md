@@ -37,7 +37,7 @@ This is slightly more involved then I can thoroughly explain right now. Basicall
 
 ## Using the Arduino PC Link with AM32 config Tool
 
-You must use version 1.67 of The [Multi ESC Config tool ](https://drive.google.com/file/d/1o5XP8kSecdH3bPRClUwI7150Od7UdhkG/view) or higher. 
+You must use version 1.67 of The [Multi ESC Config tool ](https://drive.google.com/file/d/1XACXV4w1ldtp71KJtZOjKVYttHv50o5C/view) or higher. 
 
 ![Arduino Connections](https://github.com/Voodoobrew101/Media/blob/main/Flash%20Firmware800.png?raw=true)
 
