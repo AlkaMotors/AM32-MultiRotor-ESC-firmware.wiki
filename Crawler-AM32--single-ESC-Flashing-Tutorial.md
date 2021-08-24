@@ -77,9 +77,9 @@ Alternatively if you are using a wraith32 esc for a RC crawler you can download 
 
 Relatively straight forward, make sure you have your wires in the right locations.
 
-3 wires connect the ESC to the ST-Link
-
 ![ST-Link Connections](https://github.com/Voodoobrew101/Media/blob/main/Flash%20Bootloader800.png?raw=true)
+
+3 wires connect the ESC to the ST-Link
 
 ![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+)SWD (SWDIO), 
 
@@ -149,7 +149,9 @@ Alternatively you can continue on to the Configuration tool and upload the lates
 
 Directions for Connecting to the configuration tool can be found [Here.](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/Arduino-PC-Link)
 
-
+[
+![Arduino Connections and Changing Settings](https://github.com/Voodoobrew101/Media/blob/main/Flash%20Firmware800.png?raw=true)
+](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/wiki/Arduino-PC-Link)
 
 # Step x: Testing
 
