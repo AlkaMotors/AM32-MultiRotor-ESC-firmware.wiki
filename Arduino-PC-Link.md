@@ -39,6 +39,8 @@ This is slightly more involved then I can thoroughly explain right now. Basicall
 
 You must use version 1.67 of The [Multi ESC Config tool ](https://drive.google.com/file/d/1o5XP8kSecdH3bPRClUwI7150Od7UdhkG/view) or higher. 
 
+![Arduino Connections](https://github.com/Voodoobrew101/Media/blob/main/Flash%20Firmware800.png?raw=true)
+
 Connect your programed Arduino PC Link to your PC's USB port. 
 
 Connect your ESC to your Arduino PC Link using PWM on the ESC to pin D3 on the Arduino and ground to ground.
