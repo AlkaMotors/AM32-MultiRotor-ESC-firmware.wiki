@@ -172,4 +172,7 @@ You can use a tiny BEC like [This one ](https://smile.amazon.com/dp/B0758ZTS61/r
 
 Connect all this to your RC car
 
+At this point you can try your hand at building your own firmware
+https://youtu.be/Gtim9Y21_lc
+
 That’s about it…
