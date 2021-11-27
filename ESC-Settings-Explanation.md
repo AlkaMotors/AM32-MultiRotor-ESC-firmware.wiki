@@ -3,11 +3,17 @@
 | Setting | Description | Effect |
 |--|--|--|
 |Reverse Rotation|Reverse the rotation of the motor direction, normally this would just be done by swapping two of the motor wires|motor rotates in opposite direction|
+
 |Complementary PWM|||
+
 |Variable PWM|||
+
 |Bi-Directional (fwd/rv)|Used for cars, normally crawlers. Throttle range is divided between forward and reverse where centre stick position is neutral||
+
 |Stuck Rotor Protection|||
+
 |Brake on Stop|Apply brake when the motor is not spinning|Motor will actively brake when it is not turning|
+
 |Stall Protection|||
 |Sinusoidal Startup|Slow mode startup :)||
 |30ms Telemetry|||
