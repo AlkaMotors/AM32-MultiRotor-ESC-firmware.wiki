@@ -5,20 +5,20 @@
 |Reverse Rotation|Reverse the rotation of the motor direction, normally this would just be done by swapping two of the motor wires|motor rotates in opposite direction|
 |Complementary PWM|||
 |Variable PWM|||
-|Bi-Directional (fwd/rv)|||
+|Bi-Directional (fwd/rv)|Used for cars, normally crawlers. Throttle range is divided between forward and reverse where centre stick position is neutral||
 |Stuck Rotor Protection|||
-|Brake on Stop|||
+|Brake on Stop|Apply brake when the motor is not spinning|Motor will actively brake when it is not turning|
 |Stall Protection|||
-|Sinusoidal Startup|||
+|Sinusoidal Startup|Slow mode startup :)||
 |30ms Telemetry|||
 |Use Hall Sensors|||
 |Timing Advance|||
 |Motor KV|||
 |Motor Poles|||
-|Startup power|||
+|Startup power|The amount of power to use when entering normal mode||
 |PWM Frequency|||
-|Beep Volume|||
-|Stopped Brake Level|||
+|Beep Volume|How loud the esc will beep|Changes the volume of the beep|
+|Stopped Brake Level|The force to use braking when the motor is stopped.  Useful in crawlers vehicles if you want the car to creep down a hill.||
 |Sine Startup Range|||
 |Sine Mode Power|||
-|Running Brake Level|||
+|Running Brake Level|The force used to brake the motor when it is still spinning. Useful to reduce this if using large propellers and you do not want to stress the motor. Useful in rock crawlers to avoid performing endos |More or less brake force will be applied to the motor while still rotating|
