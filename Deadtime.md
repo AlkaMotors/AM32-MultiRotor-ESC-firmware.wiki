@@ -1,5 +1,6 @@
 # Deadtime
 **Can you add a description of what deadtime is here please**
+
 Deadtime in AM32 is expressed in units of 20.8 ns, just like in BLHeli_S. Therefore, a deadtime setting of 40 units is equivalent to a deadtime of 832 ns. See https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/blob/master/Inc/targets.h for target specific values. 
 
 Deadtime can not be changed in the configurator, but by defining it for the target ESC and recompiling only.
