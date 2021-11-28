@@ -19,6 +19,6 @@
 |PWM Frequency|||
 |Beep Volume|How loud the esc will beep|Changes the volume of the beep|
 |Stopped Brake Level|The braking force that will be used when the motor is stopped.  Useful in crawlers vehicles if you want the car to creep down a hill.||
-|Sine Startup Range|The amount of throttle range to dedicate to using Sine mode|The throttle will stay in sine mode for more/or less time|
+|Sine Startup Range|The amount of throttle range to dedicate to using Sine mode. With less number motor start spin at a higher RPM |The throttle will stay in sine mode for more/or less time|
 |Sine Mode Power|The amount of torque used while in sine mode.  This setting should be adjusted with care. Higher values can result in a lot of heat being generated||
 |Running Brake Level|The force used to brake the motor when it is still spinning. Useful to reduce this if using large propellers and you do not want to stress the motor. Useful in rock crawlers to avoid performing endos |More or less brake force will be applied to the motor while still rotating|
