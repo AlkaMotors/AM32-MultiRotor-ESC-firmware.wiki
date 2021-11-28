@@ -13,7 +13,7 @@
 |30ms Telemetry|||
 |Use Hall Sensors|||
 |Timing Advance|||
-|Motor KV|||
+|Motor KV|Set number of KV of your motor,nearest||
 |Motor Poles|Set to the number of poles your motor has||
 |Startup power|The amount of power to use when entering normal mode||
 |PWM Frequency|||
