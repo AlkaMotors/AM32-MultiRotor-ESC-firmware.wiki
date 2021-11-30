@@ -6,7 +6,7 @@
 |Complementary PWM|||
 |Variable PWM|||
 |Bi-Directional (fwd/rv)|Used for cars, normally crawlers. Throttle range is divided between forward and reverse where centre stick position is neutral||
-|Stuck Rotor Protection|||
+|Stuck Rotor Protection|This setting is primarily designed for quads.  When the esc detects the motor is stuck it will 'give up' trying to turn the motor until the throttle returns to the neutral position.  This should be disabled in rock crawlers as the esc will give up when trying to get over a difficult obstacle|Detects a stock rotor and stops turning the motor until zero throttle|
 |Brake on Stop|Apply brake when the motor is not spinning|Motor will actively brake when it is not turning|
 |Stall Protection|||
 |Sinusoidal Startup|Slow mode startup :)||
