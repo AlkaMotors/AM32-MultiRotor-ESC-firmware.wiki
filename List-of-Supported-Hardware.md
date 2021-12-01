@@ -60,3 +60,7 @@ to be completed.
 
 Group       | in | in DMA | Tim_Ch | A Com | A Pwm | B Com | B Pwm | C Com | C Pwm | A Fb | B Fb | C Fb | PWM side | Com drv | Com pol | Pwm drv | Pwm pol
 ------------|----|-----|--------|-----|-----|-----|-----|-----|-----|----|----|----|------|-----|-----|-----|-----
+
+## ESC Pin Layouts
+### Aikon AK32 35a
+![aikon-ak32-35a-6s-esc-1](https://user-images.githubusercontent.com/29710771/144151056-4ff6e243-13ba-42cc-9785-60e76fd90b95.jpg)
