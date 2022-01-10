@@ -19,6 +19,7 @@ Those are known ESCs that can work with existing targets
 |           |Skystars BL32 4-in-1|         |
 |TMOTOR55   |T-Motor 55A 4-in-1 |PB4       |
 |TMOTOR45   |T-Motor 45A 4-in-1 |PA2       |
+|TEKKO32    |Tekko32_4in1       |PA2       |
 |           |Airbot Ori32 4-in-1|          |
 |           |Aikon AK32PIN 35A mini V2|    |
 |MP6531     |Wraith32           |PA2          |
