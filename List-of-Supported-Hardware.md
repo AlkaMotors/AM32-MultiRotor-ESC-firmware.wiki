@@ -42,8 +42,10 @@ Those are known ESCs that can work with existing targets
 |Target Name| Compatible ESCs   |Bootloader|
 | :-----    | ----              | ----     |
 |IFLIGHT_BLITZ_G|IFLIGHT BLITZ 55  | G071_64K|
-|G071_64K       |IFLIGHT SLIM G071 | G071_64K|
+|G071_64K       |AM32 Variants | G071_64K|
 |               |Succexx 70A G071  | G071_64K|
+|               |IFLIGHT SLIM G071 | G071_64K|
+|DT120_G071_64K |AM32 Slot Car ESC | G071_64K|
 
 # Hardware Groups
 The experimental branch puts all ESCs into a number of "hardware groups" with functionally equivalent pinouts. These are defined for each MCU.
