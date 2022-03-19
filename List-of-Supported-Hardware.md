@@ -39,6 +39,7 @@ Those are known ESCs that can work with existing targets
 |SKYSTARS   |KM-55                |  PB4   |
 
 ## G071
+|Target Name| Compatible ESCs   |Bootloader|
 | :-----    | ----              | ----     |
 |IFLIGHT_BLITZ_G|IFLIGHT BLITZ 55  | G071_64K|
 |G071_64K       |IFLIGHT SLIM G071 | G071_64K|
