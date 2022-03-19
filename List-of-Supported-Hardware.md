@@ -2,7 +2,7 @@
 ***
 Those are known ESCs that can work with existing targets
 
-
+## F051
 |Target Name| Compatible ESCs   |Bootloader|
 | :-----    | ----              | ----     |
 |IFLIGHT    |iFlight 20x20 35A  |PB4       |
@@ -34,6 +34,14 @@ Those are known ESCs that can work with existing targets
 |MAMBA F50  |DIATONE MAMBA F50PRO|PB4      |
 |MAMBA F60  |DIATONE MAMBA F60PRO|PB4      |
 |DIATONE    |HAKRC 35A 2-5S     |PB4       |
+|FLYCOLORHV |FLYCOLOR HIGH VOLTAGE|  PB4   |
+|           |Fkywoo Goku s506     |        |
+|SKYSTARS   |KM-55                |  PB4   |
+
+## G071
+|IFLIGHT_BLITZ_G|IFLIGHT BLITZ 55  | G071_64K|
+|G071_64K       |IFLIGHT SLIM G071 | G071_64K|
+|               |Succexx 70A G071  | G071_64K|
 
 # Hardware Groups
 The experimental branch puts all ESCs into a number of "hardware groups" with functionally equivalent pinouts. These are defined for each MCU.
