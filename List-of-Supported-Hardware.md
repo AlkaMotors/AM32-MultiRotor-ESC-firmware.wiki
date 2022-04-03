@@ -26,6 +26,7 @@ Those are known ESCs that can work with existing targets
 |           |Aikon AK32 35a 20x20|          |
 |           |AM MP6531 open esc variants|  |
 |FD6288     |AM FD6288 open esc variants|PA2|
+|EMAX       |Emax Formula32 45A|PA2  |
 |SISKIN     |Siskin 50A         |PA2       |
 |           |RacerStar Tatoo 8A |          |
 |HGLRC      |HGLRC 60A (T-Rex)         |PA2       |
