@@ -2,7 +2,8 @@ Connect ST-Link GND to ESC main GND pad (negative battery terminal) and power ES
 
 Connect ST-Link SWD/SWCLK to the following pads in turn and flash each ESC on the 4in1:
 
-||Motor|| SWDIO || SWCLK ||
+|Motor| SWDIO | SWCLK |
+| --- | --- | --- |
 | 4 | A | B |
 | 2 | C | D |
 | 3 | F | E |
