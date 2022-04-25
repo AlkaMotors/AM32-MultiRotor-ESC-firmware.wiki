@@ -19,14 +19,14 @@ Those are known ESCs that can work with existing targets
 |           |Skystars BL32 4-in-1|         |
 |TMOTOR55   |T-Motor 55A 4-in-1 |PB4       |
 |TMOTOR45   |T-Motor 45A 4-in-1 |PA2       |
-|TEKKO32    |Tekko32_4in1       |PA2       |
-|           |Airbot Ori32 4-in-1|          |
-|           |Aikon AK32PIN 35A mini V2|    |
 |MP6531     |Wraith32           |PA2          |
 |           |Aikon AK32 35a 20x20|          |
 |           |AM MP6531 open esc variants|  |
 |FD6288     |AM FD6288 open esc variants|PA2|
-|EMAX       |Emax Formula32 45A|PA2  |
+|           |Tekko32_4in1       |PA2       |
+|           |Airbot Ori32 4-in-1|          |
+|           |Aikon AK32PIN 35A mini V2|    |
+|           |Emax Formula32 45A|     |
 |SISKIN     |Siskin 50A         |PA2       |
 |           |RacerStar Tatoo 8A |          |
 |HGLRC      |HGLRC 60A (T-Rex)         |PA2       |
