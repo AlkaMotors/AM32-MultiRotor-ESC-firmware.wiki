@@ -1,6 +1,6 @@
 ## TL;DR
 
-- Turn on Viarable PWM frequency
+- Turn on Variable PWM frequency
 - Set Motor KV and Motor poles to match the motor
 - Always use Dshot300 as Motor/ESC protocol
 
