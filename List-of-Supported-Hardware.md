@@ -36,7 +36,7 @@ Those are known ESCs that can work with existing targets
 |MAMBA F60  |DIATONE MAMBA F60PRO|PB4      |
 |DIATONE    |HAKRC 35A 2-5S     |PB4       |
 |FLYCOLORHV |FLYCOLOR HIGH VOLTAGE|  PB4   |
-|           |Fkywoo Goku s506     |        |
+|           |Flywoo Goku s506     |        |
 |SKYSTARS   |KM-55                |  PB4   |
 
 ## G071
