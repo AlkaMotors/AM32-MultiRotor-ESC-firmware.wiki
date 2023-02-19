@@ -1,0 +1,42 @@
+# Flash AM32 to Holybro Tekko32 45A Single-ESC<br>(Artery AT32F421) with ST-LINK V2
+
+**:warning: This process is irreversible and the BLHeli32 firmware cannot be restored! :warning:**
+
+
+|||
+|-------------------------------------------------------------------|---------------|
+|Check if your ESC corresponds<br>to the described model:<br>Tekko32 45A Single-ESC, with<br>Artery AT32F421(K8U7) MCU |![Fig. 1](https://user-images.githubusercontent.com/125764759/219980709-1d104ef3-0a39-4710-8b43-a9c3dbda0e7b.jpg)|   
+|Download ST-Link Utility:<br>[https://www.st.com/en/<br>development-tools/<br>stsw-link004.html](https://www.st.com/en/development-tools/stsw-link004.html)|![Fig. 2](https://user-images.githubusercontent.com/125764759/219980870-7fb14673-4af7-485b-8f68-6ae8b2498225.png)|
+|Install software & drivers<br>(you will be ask if drivers<br>should be<br>installed during process)|
+|Plug in your ST-Link device|![Fig. 3](https://user-images.githubusercontent.com/125764759/219980906-9138088e-119b-44b1-bbce-08b11e4278f8.JPG)|
+|<p>Open ST-Link Utility</p><p>Click *ST-LINK* :arrow_right: *Firmware Update*</p>|![Fig. 4](https://user-images.githubusercontent.com/125764759/219980999-4cb07f0a-e957-4829-ba8a-1a08d2f6b8c4.png)|
+|Click *Device Connect*, then *Yes>>>>*<p>to Upgrade Firmware<br>(the upgrade is probably not necessary,<br>but this way you can make sure that<br>the ST Link works correctly)</p><br>Unplug your ST Link|![Fig. 5](https://user-images.githubusercontent.com/125764759/219981146-637f27bd-56f5-4c8d-88ce-ddb83a3ca6dc.png)|
+|Download AT32F421_AM32_Bootloader:<br>[https://github.com/AlkaMotors/<br>AT32F421_AM32_Bootloader](https://github.com/AlkaMotors/AT32F421_AM32_Bootloader)<br><br>Unzip file|![Fig. 6](https://user-images.githubusercontent.com/125764759/219981187-cbda1abf-f220-4083-9e0a-be60f83ada0e.png)|
+|<p>Download Keil MDK-Arm:<br>[https://www.keil.com/download/product/](https://www.keil.com/download/product/)</p>Install software & drivers<br>(you will be ask if drivers should<br>be installed during process)|![Fig. 7](https://user-images.githubusercontent.com/125764759/219981253-06337ad6-5e59-4851-8adb-b4fccaddeb24.png)|
+|Go to the Bootloader folder and<br>Unzip `ArteryTek.AT32F421…`<br>(Just double click and you will be<br>asked to install "Keil Pack Unzip"<br>Confirm<br>Unzip the Pack by clicking *Next>>*<br>Close everything|![Fig. 8](https://user-images.githubusercontent.com/125764759/219981342-5e9171a9-29be-4233-b21f-6a09384f7f0a.png)|
+|<p>**Now it‘s time to connect to the ESC**</p>Connect the pads to the<br>corresponding pins of the<br>ST-Link as shown in the photo.<p>You can solder thin wires to the<br>pads or make the contact with<br>pogo pins (which I prefer).</p><p>The cables should all have the<br>same length and should be<br>twisted together</p>:bangbang: Be very careful on the<br>`SWCLK` pad with this ESC!<br>Here is extremely little space to<br>the capacitors, to which V_Bat<br>is applied :bangbang:|![Fig. 9](https://user-images.githubusercontent.com/125764759/219981368-0c8087ad-3744-447d-926d-7fb3dd2b3269.png)|
+|<p>ℹ️ For me, the Pogo Pins<br>P75-B1 work very well.</p><p>Connect a battery plug to<br>the `+` and `-` pad on the ESC.</p>|![Fig. 10](https://user-images.githubusercontent.com/125764759/219981437-e448bdcd-7906-42c4-bcb4-e88cbcfcde76.jpg)|
+|<p>Plug in your ST Link</p><p>Power the ESC</p>Go to the Bootloader folder and<br>open the `AM32` Project file<br>(µVision will open)|![Fig. 11](https://user-images.githubusercontent.com/125764759/219981507-76de68d0-21e6-4578-af22-df3e94dc88d3.png)|
+|Right click *Target 1*,<br>click *Options for Target 1'…*|![Fig. 12](https://user-images.githubusercontent.com/125764759/219981541-43d4531b-e46c-42a3-b5da-ebad4e26ba97.png)|
+|Go to *Debug*-Tab (1)<br>Select *ST Link Debugger* from dropdown (2)<br>Click *Settings* (3)|![Fig. 13](https://user-images.githubusercontent.com/125764759/219981575-22c10afd-858d-48d1-81fd-ad9faee27382.png)|
+|If everything is connected<br>correctly, you will see your target<br>under *SW Device*.<p>Confirm both windows with *OK*</p><p>If you see no target connected,<br>check your wiring between the ESC<br>and the ST Link /<br>check if the ESC is powered on</p>|![Fig. 14](https://user-images.githubusercontent.com/125764759/219981601-a36ed44e-04f7-42a5-801c-1368bd60798f.png)|
+|Right click *Target 1*,<br>click *Options for Target 1'…*<br>:arrow_right: *Debug* :arrow_right: *Settings*<br>:arrow_right: *Flash Download* (1)<br>Select the *Programming Algorithm* (2)<br>Click *Remove* (3)<br>Click *Add* (4)|![Fig. 15](https://user-images.githubusercontent.com/125764759/219981636-1babf1fd-f4b7-4d65-90ed-9627be16f9fa.png)|
+|Select the Flash Programming Algorithm<br>`AT32F421 Flash user system data` (1)<br>Click *Add* (2)<br>Confirm both windows with *OK*|![Fig. 16](https://user-images.githubusercontent.com/125764759/219981678-dcbcdfd7-0da9-42ab-9259-31deb879a55e.png)|
+|On the main screen select<br>*Flash* :arrow_right: *Download*|![Fig. 17](https://user-images.githubusercontent.com/125764759/219981708-bed30f09-93b7-45c6-b41b-81fb8de557d3.png)|
+|<p>Ignore the Error message and<br>confirm with *OK*</p>Right click *Target 1*,<br>click *Options for Target 1'…*<br>:arrow_right: *Debug* :arrow_right: *Settings*<br>:arrow_right: *Flash Download*|![Fig. 18](https://user-images.githubusercontent.com/125764759/219981739-8c370ee5-200b-4a96-9427-3b2eaed61735.png)|
+|Select the *Programming Algorithm* (1)<br>Click *Remove* (2)<br>Click *Add* (3)|![Fig. 19](https://user-images.githubusercontent.com/125764759/219981766-05456950-bdd1-49a3-aa1b-5fdebee789cb.png)|
+|<p>Select the Flash Programming Algorithm<br>`AT32F421 Int. Flash` (1)<br>Click *Add* (2)<br>Confirm both windows with *OK*</p>ℹ️ Bootloader is set to `PA2` by<br>default, so you don’t have to<br>change something here|![Fig. 20](https://user-images.githubusercontent.com/125764759/219981804-a4f4ba32-61b4-40dd-b224-9ca19b364487.png)|
+|<p>On the main screen select<br>*Flash* :arrow_right: *Download*</p><p>**Bootloader done!**</p>Close µVision window<br>Unplug ESC<br>Unplug ST Link and remove<br>connection to the ESC<br>(SWDIO, SWCLK, GND)|![Fig. 21](https://user-images.githubusercontent.com/125764759/219981831-876b9ef2-8856-4777-a071-675e93c3ad9d.png)|
+|<p>Download the ESC Config Tool:<br>[https://drive.google.com/file/d<br>/1qw2f7nM6OZftIE5GTgMPWB5zXCELxYG9/view](https://drive.google.com/file/d/1qw2f7nM6OZftIE5GTgMPWB5zXCELxYG9/view)<br>Unzip to a folder</p><p>Download and save the firmware (1)<br>`AM32_WRAITH32_F421`:<br>[https://github.com/AlkaMotors/<br>AM32-MultiRotor-ESC-firmware/releases](https://github.com/AlkaMotors/AM32-MultiRotor-ESC-firmware/releases)|![Fig. 22](https://user-images.githubusercontent.com/125764759/219981865-a28393aa-c3a0-47b6-9955-5c6d51f2c49c.png)|
+|<p>Connect your ESC to a<br>Betaflight flightcontroller:</p><br><li>Connect PWM pad of the ESC<br>to a motor pad on the FC</li><br><li>Connect GND pad from the ESC<br>to GND next to the motor pads</li><br><li>Connect the FC to<br>your computer via USB</li>||
+|<p>Do NOT power your ESC</p><p>Start the ESC Config Tool:<br>`SerialPortConnector`</p>|![Fig. 23](https://user-images.githubusercontent.com/125764759/219981903-210605cc-2f35-49f8-86c7-8face94be793.png)|
+|<p>Select the right COM Port<br>and hit *Connect*</p>Power your ESC|![Fig. 24](https://user-images.githubusercontent.com/125764759/219981927-45539823-30f7-4330-b1ce-f907e119d629.png)|
+|<p>Goto *Flash*-Tab (1) and select the<br>motor your ESC is attached to (2)<br>Click *Load Firmware* (3) and<br>select the downloaded firmware file<br>Click *Flash Firmware* (4)</p><p>**All done!** 🏁</p>|![Fig. 25](https://user-images.githubusercontent.com/125764759/219981946-aea8761f-d246-498d-ad48-515e30627fe9.png)|
+
+
+
+
+
+
+                     
+
