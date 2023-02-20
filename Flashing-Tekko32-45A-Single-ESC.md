@@ -5,7 +5,7 @@
 
 |||
 |-------------------------------------------------------------------|---------------|
-||ℹ️ **In case of display problems of the images, please load the website as desktop version**|
+|ℹ️ **In case of display problems of the images, please load the website as desktop version**||
 |Check if your ESC corresponds<br>to the described model:<br>Tekko32 45A Single-ESC, with<br>Artery AT32F421(K8U7) MCU |![Fig. 1](https://user-images.githubusercontent.com/125764759/219980709-1d104ef3-0a39-4710-8b43-a9c3dbda0e7b.jpg)|   
 |Download ST-Link Utility:<br>[https://www.st.com/en/<br>development-tools/<br>stsw-link004.html](https://www.st.com/en/development-tools/stsw-link004.html)|![Fig. 2](https://user-images.githubusercontent.com/125764759/219980870-7fb14673-4af7-485b-8f68-6ae8b2498225.png)|
 |Install software & drivers<br>(you will be ask if drivers<br>should be<br>installed during process)|
