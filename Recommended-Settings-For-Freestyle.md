@@ -2,7 +2,6 @@
 
 - Turn on Variable PWM frequency
 - Set Motor KV and Motor poles to match the motor
-- Always use Dshot300 as Motor/ESC protocol
 
 ## Variable PWM Frequency 
 
@@ -26,12 +25,6 @@ In AM32, KV and the poles together determine the trigger threshold of "low speed
 
 Although it is difficult for you to obtain an accurate KV number, in most cases, just setting it to the KV number provided by the manufacturer is sufficient to meet the demand.
 
-## Motor/ESC Protocol
-
-When you wanna use bi-directional Dshot to get RPM feedback from ESCs, you should use Dshot300, as the bi-directional Dshot has inevitable errors, and we only support Dshot300 when Dshot is in bi-direction.
-
-For regular Dshot, Dshot300/600 works fine.
-
-## What about the rest settings?
+## What about the rest of the settings?
 
 If you have no other special requirement and just wanna fly a typical freestyle drone, then you should keep the rest of the parameters as default.
