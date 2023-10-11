@@ -4,7 +4,7 @@
 |--|--|--|
 |Reverse Rotation|Reverse the rotation of the motor direction, normally this would just be done by swapping two of the motor wires|motor rotates in opposite direction|
 |Complementary PWM|Apples to pwm to the complementary output during the pwm Off time. This acts as a brake slowing the motor when going from a higher duty cycle to lower duty cycle||
-|Variable PWM|ESC FETs will be switched with automatic variable range timings||
+|Variable PWM|ESC FETs will be switched with automatic PWM timing based on the motors rpm. This is to avoid pwm frequency/commutation frequency interference||
 |Bi-Directional (fwd/rv)|Used for cars, normally crawlers. Throttle range is divided between forward and reverse where centre stick position is neutral||
 |Stuck Rotor Protection|This setting is primarily designed for quads.  When the esc detects the motor is stuck it will 'give up' trying to turn the motor until the throttle returns to the neutral position.  This should be disabled in rock crawlers as the esc will give up when trying to get over a difficult obstacle|Detects a stuck rotor and stops turning the motor until zero throttle|
 |Brake on Stop|Apply brake when the motor is not spinning|Motor will actively brake when it is not turning. Good for Crawlers|
