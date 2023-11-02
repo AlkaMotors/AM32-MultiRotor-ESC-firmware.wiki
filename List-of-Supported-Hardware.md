@@ -52,14 +52,14 @@ Those are known ESCs that can work with existing targets
 The experimental branch puts all ESCs into a number of "hardware groups" with functionally equivalent pinouts. These are defined for each MCU.
 
 ## F051
-Group       | in | in DMA | Tim_Ch | A Com | A Pwm | B Com | B Pwm | C Com | C Pwm | A Fb | B Fb | C Fb | PWM side | Com drv | Com pol | Pwm drv | Pwm pol
-------------|----|-----|--------|-----|-----|-----|-----|-----|-----|----|----|----|------|-----|-----|-----|-----
-A           | A2 |  5  | 15_1   | B1  | A10 | B0  | A9  | A7  | A8  | A5 | A4 | A0 | high | PP  | pos | PP  | pos
-B           | B4 |  4  | 3_1    | B1  | A10 | B0  | A9  | A7  | A8  | A0 | A4 | A5 | high | PP  | pos | PP  | pos
-C           | A2 |  5  | 15_1   | B0  | A9  | A7  | A8  | B1  | A10 | A4 | A5 | A0 | high | PP  | pos | PP  | pos
-D*          | A2 |  5  | 15_1   | B1  | A10 | B0  | A9  | A7  | A8  | A0 | A4 | A5 | high | PP  | pos | PP  | pos
-E           | A2 |  5  | 15_1   | A7  | A8  | B0  | A9  | B1  | A10 | A0 | A4 | A5 | high | PP  | pos | PP  | pos
-F           | B4 |  4  | 3_1    | B1  | A10 | B0  | A9  | A7  | A8  | A5 | A0 | A4 | high | PP  | pos | PP  | pos
+Group       | in | in DMA | Tim_Ch | A Com | A Pwm | B Com | B Pwm | C Com | C Pwm | A Fb | B Fb | C Fb | Ref Fb | PWM side | Com drv | Com pol | Pwm drv | Pwm pol
+------------|----|-----|--------|-----|-----|-----|-----|-----|-----|----|----|----|----|------|-----|-----|-----|-----
+A           | A2 |  5  | 15_1   | B1  | A10 | B0  | A9  | A7  | A8  | A5 | A4 | A0 | A1 | high | PP  | pos | PP  | pos
+B           | B4 |  4  | 3_1    | B1  | A10 | B0  | A9  | A7  | A8  | A0 | A4 | A5 | A1 | high | PP  | pos | PP  | pos
+C           | A2 |  5  | 15_1   | B0  | A9  | A7  | A8  | B1  | A10 | A4 | A5 | A0 | A1 | high | PP  | pos | PP  | pos
+D*          | A2 |  5  | 15_1   | B1  | A10 | B0  | A9  | A7  | A8  | A0 | A4 | A5 | A1 | high | PP  | pos | PP  | pos
+E           | A2 |  5  | 15_1   | A7  | A8  | B0  | A9  | B1  | A10 | A0 | A4 | A5 | A1 | high | PP  | pos | PP  | pos
+F           | B4 |  4  | 3_1    | B1  | A10 | B0  | A9  | A7  | A8  | A5 | A0 | A4 | A1 | high | PP  | pos | PP  | pos
 
 *) D was removed from the code because it is equivalent to C, with a different phase order. It's included for completeness, to fill the gap between C and E.
 
