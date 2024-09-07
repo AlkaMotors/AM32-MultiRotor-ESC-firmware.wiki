@@ -18,7 +18,8 @@ Those are known ESCs that can work with existing targets
 |           |Aikon AK32 35ASingle|         | 
 |           |Skystars BL32 4-in-1|         |
 |TMOTOR55   |T-Motor 55A 4-in-1 |PB4       |
-|TMOTOR45   |T-Motor 45A 4-in-1 |PB4       |
+|TMOTOR45   |T-Motor 45A 4-in-1 |PA2       |
+|TMOTOR45A  |T-Motor 45A 4-in-1 |PB4       |
 |MP6531     |Wraith32           |PA2          |
 |           |Aikon AK32 35a 20x20|          |
 |           |AM MP6531 open esc variants|  |
