@@ -1,0 +1,1 @@
+help, need a 4in1 esc target to flash on am32. NeutronRC 70a/80a 3s-12s xclass 4in1 esc blheli32(31.8.3) there is no rpm filter and dshot
